@@ -8,7 +8,7 @@ Registra aquí tus reuniones diarias. Cada entrada debe incluir la fecha, lo que
 
 
 Fecha: 16/07/2024
-Lo que hice desde 01/07/2024 : instale angular, cree los componentes nav,pagina principal, footer, catalogo y registro. ingrese las historias de usuarios a github y cree el primer release.
+Lo que hice desde 01/07/2024 : instale angular, cree los componentes nav, pagina principal, footer, catalogo y registro. ingrese las historias de usuarios a github y cree el primer release.
 
 Lo que haré hoy: Empezaré instalar django para conectar con el login y creare la base de datos.
 Impedimentos: Ninguno.
